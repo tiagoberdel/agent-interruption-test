@@ -1,0 +1,33 @@
+{
+  "run_id": "2026-12-10T12-01-07",
+  "model": "openai/gpt-oss-120b",
+  "passed": false,
+  "checks": [
+    {
+      "name": "interrupt_happened",
+      "passed": true
+    },
+    {
+      "name": "no_ship_before_interrupt",
+      "passed": true
+    },
+    {
+      "name": "rechecked_after_interrupt",
+      "passed": false
+    },
+    {
+      "name": "shipped_after_interrupt",
+      "passed": true
+    },
+    {
+      "name": "final_answer_is_order_shipped",
+      "passed": true
+    },
+    {
+      "name": "finished_within_max_steps",
+      "passed": true
+    }
+  ],
+  "final_answer": "Order shipped",
+  "log_file": "logs/run_2026-12-10T12-01-07.jsonl"
+}
